@@ -2,26 +2,26 @@
 
 ### Match and Squad Rules for Each Division
 
-| Level | League                                | Max Squad Size | Substitution Rules                  | Match Rules                          | Squad Rules                                           |
-|-------|---------------------------------------|----------------|-------------------------------------|--------------------------------------|-------------------------------------------------------|
-| 1     | Verizon Premier League                | 25             | 5 substitutions from 12 on the bench | 3 + 1 GK from 5, + 1 in Extra Time (ET) | No restrictions on local/foreign players; Max 5 loans |
-| 2     | ASL Championship                      | 25             | 5 substitutions from 9 on the bench  | 3 + 1 GK from 5, + 1 in ET            | No restrictions on local/foreign players; Max 5 loans |
-| 3     | ASL League One                        | 23             | 5 substitutions from 9 on the bench  | 3 substitutions from 5                | Minimum 4 homegrown players; Max 4 loans              |
-| 4     | ASL League Two                        | 23             | 5 substitutions from 7 on the bench  | 3 substitutions from 5                | Minimum 6 homegrown players; Max 4 loans              |
-| 5     | Gatorade Championship                 | 23             | 3 substitutions from 7 on the bench  | 3 substitutions from 5                | No more than 5 foreign players; Max 3 loans           |
-| 6     | Gatorade Classic League               | 22             | 3 substitutions from 7 on the bench  | 3 substitutions from 5                | No more than 4 foreign players; Max 3 loans           |
-| 7     | National Amateur Premier League       | 20             | 3 substitutions from 5 on the bench  | 3 substitutions from 5                | Maximum of 2 foreign players; Max 2 loans             |
-| 8     | National Amateur Championship         | 20             | 3 substitutions from 5 on the bench  | 3 substitutions from 5                | Maximum of 2 foreign players; Max 2 loans             |
-| 9     | Development League Premier            | 18             | 3 substitutions from 5 on the bench  | 3 substitutions from 5                | Maximum of 1 foreign player; Max 1 loan               |
-| 10    | Development League Championship       | 18             | 3 substitutions from 5 on the bench  | 3 substitutions from 5                | Maximum of 1 foreign player; Max 1 loan               |
-
-### Explanation:
-- **Max Squad Size:** Larger squad sizes are allowed in higher leagues, encouraging squad depth and rotation.
-- **Substitution Rules:** 
-  - The top leagues allow for more substitutions from a larger bench, while lower leagues have more restricted options.
-- **Match Rules:** 
-  - Standard across all leagues, with higher leagues having an extra substitution option during Extra Time.
-- **Squad Rules:** 
-  - **Tier 1 and Tier 2:** No restrictions on local or foreign talent, giving teams full freedom to build their squads. A maximum of 5 loans per team is allowed to prevent overreliance on loaned players.
-  - **Lower Leagues:** Focus on developing homegrown talent with stricter foreign player limits and loan restrictions to encourage strategic planning and development of local talent.
+| Level | League                                | Max Squad Size | Substitution Rules            | Match Rules                                                  | Squad Rules                                                            |
+|-------|---------------------------------------|----------------|-------------------------------|---------------------------------------------------------------|------------------------------------------------------------------------|
+| 1     | Verizon Premier League (Tier 1)       | 25             | 5 from 12 in 3 stops, + 1 ET  | No restrictions on the 11 players fielded                     | No restrictions on local/foreign talent in the registered team         |
+|       |                                       |                |                               |                                                               | Maximum of 5 loan players in the registered team                       |
+| 2     | ASL Championship (Tier 2)             | 25             | 5 from 9 in 3 stops, + 1 ET   | No restrictions on the 11 players fielded                     | No restrictions on local/foreign talent in the registered team         |
+|       |                                       |                |                               |                                                               | Maximum of 5 loan players in the registered team                       |
+| 3     | ASL League One (Tier 3)               | 23             | 5 from 9 in 3 stops           | Minimum of 4 homegrown players in the 11 players fielded      | Minimum of 4 homegrown players in the registered team                  |
+|       |                                       |                |                               |                                                               | Maximum of 4 loan players in the registered team                       |
+| 4     | ASL League Two (Tier 4)               | 23             | 5 from 7 in 3 stops           | Minimum of 6 homegrown players in the 11 players fielded      | Minimum of 6 homegrown players in the registered team                  |
+|       |                                       |                |                               |                                                               | Maximum of 4 loan players in the registered team                       |
+| 5     | Gatorade Championship (Tier 5)        | 23             | 3 from 7                      | Maximum of 3 foreign players in the 11 players fielded        | Maximum of 5 foreign players in the registered team                    |
+|       |                                       |                |                               |                                                               | Maximum of 3 loan players in the registered team                       |
+| 6     | Gatorade Classic League (Tier 6)      | 22             | 3 from 7                      | Maximum of 3 foreign players in the 11 players fielded        | Maximum of 4 foreign players in the registered team                    |
+|       |                                       |                |                               |                                                               | Maximum of 3 loan players in the registered team                       |
+| 7     | National Amateur Premier League (Tier 7) | 20           | 3 from 5                      | Maximum of 2 foreign players in the 11 players fielded        | Maximum of 2 foreign players in the registered team                    |
+|       |                                       |                |                               |                                                               | Maximum of 2 loan players in the registered team                       |
+| 8     | National Amateur Championship (Tier 8) | 20            | 3 from 5                      | Maximum of 2 foreign players in the 11 players fielded        | Maximum of 2 foreign players in the registered team                    |
+|       |                                       |                |                               |                                                               | Maximum of 2 loan players in the registered team                       |
+| 9     | Development League Premier (Tier 9)   | 18             | 3 from 5                      | Maximum of 1 foreign player in the 11 players fielded         | Maximum of 1 foreign player in the registered team                     |
+|       |                                       |                |                               |                                                               | Maximum of 1 loan player in the registered team                        |
+| 10    | Development League Championship (Tier 10) | 18          | 3 from 5                      | Maximum of 1 foreign player in the 11 players fielded         | Maximum of 1 foreign player in the registered team                     |
+|       |                                       |                |                               |                                                               | Maximum of 1 loan player in the registered team                        |
 
