@@ -1,0 +1,26 @@
+We will use the provided data for T1 as a baseline and extend it to each division while considering that lower tiers, especially development leagues, won’t have strict financial fair play (FFP) rules. Starting from Tier 5 and up, FFP rules will gradually become more significant.
+
+Below is the proposed FFP chart, filling in the blanks based on the given data and scaling down as we move through the tiers:
+
+| Tier | Period to Check   | Income Type to Use      | Expenditure Types to Use  | Percentage of Income to Use in Calculations | Lowest Percentage of Income Against Expenditure Allowed | Transfer Embargo (y/n) | Length of Embargo | Fine (y/n) | Fine Amount | Fine Percentage of Amount Over | Points Deduction |
+|------|-------------------|-------------------------|---------------------------|---------------------------------------------|---------------------------------------------------------|-----------------------|------------------|------------|-------------|---------------------------------|------------------|
+| 1    | Financial Year    | TV Revenue, Sponsorship | Player Salaries, Bonuses  | 60%                                         | 60%                                                     | y                     | 1 window         | y          | $2,000,000  | 60%                             | 5                |
+| 2    | Financial Year    | TV Revenue, Sponsorship | Player Salaries, Bonuses  | 50%                                         | 55%                                                     | y                     | 1 window         | y          | $1,500,000  | 50%                             | 4                |
+| 3    | Financial Year    | TV Revenue, Merchandising| Player Salaries, Bonuses  | 50%                                         | 50%                                                     | y                     | 1 window         | y          | $1,000,000  | 40%                             | 3                |
+| 4    | Financial Year    | Sponsorship, Merchandising| Player Salaries, Travel Costs| 40%                                       | 50%                                                     | y                     | 1 window         | y          | $750,000    | 40%                             | 3                |
+| 5    | 1 Season          | Sponsorship, Merchandising| Player Salaries, Travel Costs| 40%                                       | 45%                                                     | y                     | 1 window         | y          | $500,000    | 35%                             | 2                |
+| 6    | 1 Season          | Sponsorship, Grants     | Player Salaries, Travel Costs| 30%                                       | 40%                                                     | y                     | 1 window         | y          | $250,000    | 30%                             | 2                |
+| 7    | 2 Seasons         | Grants, Matchday Income | Player Salaries, Youth Scheme | 30%                                       | 35%                                                     | y                     | 1 window         | y          | $100,000    | 25%                             | 1                |
+| 8    | 2 Seasons         | Matchday Income, Grants | Player Salaries, Youth Scheme | 25%                                       | 30%                                                     | y                     | 1 window         | y          | $50,000     | 20%                             | 1                |
+| 9    | Not Applicable    | None                    | None                      | No FFP                                      | No FFP                                                  | n                     | N/A              | n          | N/A         | N/A                             | 0                |
+| 10   | Not Applicable    | None                    | None                      | No FFP                                      | No FFP                                                  | n                     | N/A              | n          | N/A         | N/A                             | 0                |
+
+### Explanation:
+1. **Tier 1 (MLSP):** As the top league, T1 has the most stringent FFP rules, with 60% of income calculated for financial fair play and a potential fine of $2M for violations.
+2. **Tier 2:** The regulations are slightly lighter than Tier 1, with a 50% income calculation and a fine of $1.5M for violations.
+3. **Tier 3:** Similar to Tier 2 but with slightly lower thresholds and a lower fine. Points deduction and transfer embargo are still in place.
+4. **Tier 4 and Tier 5:** These leagues have softer regulations, with a smaller percentage of income used for FFP and lower fines for violations.
+5. **Tier 6 and Tier 7:** Semi-pro leagues still enforce FFP but at a much lighter level. The focus shifts to youth development with lighter penalties and lower fines.
+6. **Tier 8 and below:** Development and amateur leagues have minimal or no FFP rules. The focus here is on player development rather than strict financial regulation.
+
+This chart should help enforce financial responsibility at higher tiers while keeping regulations realistic for lower levels. Let me know if you'd like to further adjust specific tiers or penalties.
