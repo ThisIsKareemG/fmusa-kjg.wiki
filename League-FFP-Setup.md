@@ -1,6 +1,4 @@
-We will use the provided data for T1 as a baseline and extend it to each division while considering that lower tiers, especially development leagues, won’t have strict financial fair play (FFP) rules. Starting from Tier 5 and up, FFP rules will gradually become more significant.
 
-Below is the proposed FFP chart, filling in the blanks based on the given data and scaling down as we move through the tiers:
 
 | Tier | Period to Check   | Income Type to Use      | Expenditure Types to Use  | Percentage of Income to Use in Calculations | Lowest Percentage of Income Against Expenditure Allowed | Transfer Embargo (y/n) | Length of Embargo | Fine (y/n) | Fine Amount | Fine Percentage of Amount Over | Points Deduction |
 |------|-------------------|-------------------------|---------------------------|---------------------------------------------|---------------------------------------------------------|-----------------------|------------------|------------|-------------|---------------------------------|------------------|
@@ -22,5 +20,3 @@ Below is the proposed FFP chart, filling in the blanks based on the given data a
 4. **Tier 4 and Tier 5:** These leagues have softer regulations, with a smaller percentage of income used for FFP and lower fines for violations.
 5. **Tier 6 and Tier 7:** Semi-pro leagues still enforce FFP but at a much lighter level. The focus shifts to youth development with lighter penalties and lower fines.
 6. **Tier 8 and below:** Development and amateur leagues have minimal or no FFP rules. The focus here is on player development rather than strict financial regulation.
-
-This chart should help enforce financial responsibility at higher tiers while keeping regulations realistic for lower levels. Let me know if you'd like to further adjust specific tiers or penalties.
