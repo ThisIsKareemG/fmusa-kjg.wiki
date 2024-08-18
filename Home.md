@@ -4,6 +4,7 @@ Welcome to the fmusa-kjg wiki!
 
 # USA Configuration
 ## Match Rules
+* [[General Match Rules]]
 ### Squad Registration Preiods
 * [[Out of WIndow Registration Options]]
 ### Squad Selection Rules 
