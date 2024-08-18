@@ -1,6 +1,6 @@
 ### MLS Tier 0
 
-[[Configs T1 ‐ Requirements General Settings]]
+[[Configs MLSP ‐ Requirements General Settings]]
 
 ### ASC Tier 1
 
