@@ -6,3 +6,5 @@ Welcome to the fmusa-kjg wiki!
 ## Match Rules
 ### Squad Selection Rules 
 * [Match and Squad Rules for Each Division](https://github.com/ThisIsKareemG/fmusa-kjg/wiki/Match-and-Squad-Rules-for-Each-Division)
+### Squad Reward Rules
+* [[Squard Reward Rules ‐ U21 Team Share]]
