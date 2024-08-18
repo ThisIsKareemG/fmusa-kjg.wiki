@@ -4,7 +4,10 @@ Welcome to the fmusa-kjg wiki!
 
 # USA Configuration
 ## Match Rules
+### Squad Registration Preiods
 ### Squad Selection Rules 
 * [Match and Squad Rules for Each Division](https://github.com/ThisIsKareemG/fmusa-kjg/wiki/Match-and-Squad-Rules-for-Each-Division)
 ### Squad Reward Rules
 * [[Squard Reward Rules ‐ U21 Team Share]]
+### Finanical Fair Play
+
