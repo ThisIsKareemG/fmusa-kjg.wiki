@@ -14,3 +14,8 @@ Welcome to the fmusa-kjg wiki!
 ### Finanical Fair Play
 * [[Finance Fair Play Settings]]
 
+## Competition
+
+### Reqiurement/general
+[[Minimum Traning level Facility Requirments]]
+
