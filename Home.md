@@ -11,4 +11,5 @@ Welcome to the fmusa-kjg wiki!
 ### Squad Reward Rules
 * [[Squard Reward Rules ‐ U21 Team Share]]
 ### Finanical Fair Play
+* [[Finance Fair Play Settings]]
 
