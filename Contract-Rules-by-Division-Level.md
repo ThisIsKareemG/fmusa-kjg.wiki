@@ -27,3 +27,20 @@ These rules will consider maximum and minimum contract durations, along with spe
 3. **Youth Contracts:** Implement caps on wages to ensure youth development remains focused on the sport rather than financial gain.
 4. **Expired Contracts:** Allow players to negotiate new contracts 6 months before the current contract expires to maintain fluidity in player movement.
 
+## Expired Contracts Data
+
+# Age Requirements for Contract Renewal Agreement by Tier
+
+| Tier | League Name                           | Minimum Age | Maximum Age |
+|------|---------------------------------------|-------------|-------------|
+| 1    | Major League Soccer Premiership (MLSP)| 22          | 30          |
+| 2    | ASL Championship                      | 21          | 29          |
+| 3    | ASL League One                        | 20          | 28          |
+| 4    | ASL League Two                        | 19          | 27          |
+| 5    | Gatorade Championship                 | 18          | 26          |
+| 6    | Gatorade Classic League               | 18          | 25          |
+| 7    | National Amateur Premier League       | 17          | 24          |
+| 8    | National Amateur Championship         | 17          | 23          |
+| 9    | Development League Premier            | 16          | 21          |
+| 10   | Development League Championship       | 16          | 20          |
+
