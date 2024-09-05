@@ -1,0 +1,1 @@
+* Fixing Promo/Rel issues with groups. [[Guide-Promo/Rel Issue Fix]]
