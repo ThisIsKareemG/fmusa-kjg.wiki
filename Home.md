@@ -1,5 +1,7 @@
 Welcome to the fmusa-kjg wiki!
 
+* Guides and Workthroughs [[GUIDES]]
+
 [[USA Pyramid Reference]]
 
 # USA Configuration
