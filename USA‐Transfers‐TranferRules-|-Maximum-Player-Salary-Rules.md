@@ -2,17 +2,17 @@ Here’s an updated chart that includes the max player salary cap, the number of
 
 ### Max Player Salary Structure by Division
 
-| Division                             | Max Player Salary per Year | Number of Exempt Players | Exempt Player Max Salary per Year |
+| Division                             | Max Player Salary per Week | Number of Exempt Players | Exempt Player Max Salary per Week |
 |--------------------------------------|----------------------------|--------------------------|-----------------------------------|
-| **ASC (Tier 2)**                     | $2,500,000                 | 3                        | $5,000,000                        |
-| **ASL League One (Tier 3)**          | $1,250,000                 | 2                        | $2,500,000                        |
-| **ASL League Two (Tier 4)**          | $750,000                   | 2                        | $1,500,000                        |
-| **Gatorade Championship (Tier 5)**   | $500,000                   | 1                        | $1,000,000                        |
-| **Gatorade Classic League (Tier 6)** | $300,000                   | 1                        | $600,000                          |
-| **National Amateur Premier League (Tier 7)** | $150,000             | 1                        | $300,000                          |
-| **National Amateur Championship (Tier 8)** | $100,000             | 1                        | $200,000                          |
-| **Development League Premier (Tier 9)** | $50,000               | 0                        | Not Applicable                    |
-| **Development League Championship (Tier 10)** | $25,000            | 0                        | Not Applicable                    |
+| **ASC (Tier 2)**                     | $48,077                    | 3                        | $96,154                           |
+| **ASL League One (Tier 3)**          | $24,038                    | 2                        | $48,077                           |
+| **ASL League Two (Tier 4)**          | $14,423                    | 2                        | $28,846                           |
+| **Gatorade Championship (Tier 5)**   | $9,615                     | 1                        | $19,231                           |
+| **Gatorade Classic League (Tier 6)** | $5,769                     | 1                        | $11,538                           |
+| **National Amateur Premier League (Tier 7)** | $2,885              | 1                        | $5,769                            |
+| **National Amateur Championship (Tier 8)** | $1,923              | 1                        | $3,846                            |
+| **Development League Premier (Tier 9)** | $962                  | 0                        | Not Applicable                    |
+| **Development League Championship (Tier 10)** | $481              | 0                        | Not Applicable                    |
 
 ### Analysis:
 
