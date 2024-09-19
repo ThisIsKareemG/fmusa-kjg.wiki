@@ -1,4 +1,6 @@
 These screen shots are from ASL1 and will need to be updated correctly for the league being edited.
+![image](https://github.com/user-attachments/assets/f12f4957-33ea-4841-9d03-c6c9d12df8a5)
+![image](https://github.com/user-attachments/assets/579ea4e7-9033-4fd7-a1a2-43c368c38204)
 
 ![image](https://github.com/user-attachments/assets/270ddaed-a733-4fdd-b4d8-47ac5ec677e6)
 ![image](https://github.com/user-attachments/assets/5e586e15-3a66-4c7a-a553-d53d1558ba47)
