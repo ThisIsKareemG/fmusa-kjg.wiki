@@ -19,6 +19,6 @@ Welcome to the fmusa-kjg wiki!
 ## Competition
 
 ### Reqiurement/general
-[[Minimum Traning level Facility Requirments]]
-[[Config ASC1 Stages-0-General]]
+* [[Minimum Traning level Facility Requirments]]
+* [[Config ASC1 Stages-0-General]]
 
