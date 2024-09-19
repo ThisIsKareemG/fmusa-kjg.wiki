@@ -20,6 +20,8 @@ Welcome to the fmusa-kjg wiki!
 
 ### Reqiurement/general
 * [[Minimum Traning level Facility Requirments]]
+### Stages
 * [[Config ASC1 Stages-0-General]]
 * [[Config Stage-0-GroupSettings]]
+* [[Config Stage-0-LeagueSettings-AllGroups]]
 
