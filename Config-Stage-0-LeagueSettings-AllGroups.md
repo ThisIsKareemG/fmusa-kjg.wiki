@@ -17,3 +17,4 @@ Notes (Settings to update)
 * Substitution Rules - https://github.com/ThisIsKareemG/fmusa-kjg/wiki/Match,-Sub,--and-Squad-Rules-for-Each-Division
 * Minium statidum Capcity - https://github.com/ThisIsKareemG/fmusa-kjg/wiki/League-Ground-Requirements
 * Mining seating capacity - https://github.com/ThisIsKareemG/fmusa-kjg/wiki/League-Ground-Requirements
+* prize Money - https://github.com/ThisIsKareemG/fmusa-kjg/wiki/League-Design-Structure
