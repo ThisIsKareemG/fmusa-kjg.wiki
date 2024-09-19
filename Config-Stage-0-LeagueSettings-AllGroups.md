@@ -14,5 +14,6 @@ Notes (Settings to update)
 * TV Money Added To Stage (set for this stage)
 * Points for Adinstration - https://github.com/ThisIsKareemG/fmusa-kjg/wiki/Adminstration-%E2%80%90-Points-Deduction
 * Adminstration cut off date is the same for all leagues 4/15/2000
+* Substitution Rules - https://github.com/ThisIsKareemG/fmusa-kjg/wiki/Match,-Sub,--and-Squad-Rules-for-Each-Division
 * Minium statidum Capcity - https://github.com/ThisIsKareemG/fmusa-kjg/wiki/League-Ground-Requirements
 * Mining seating capacity - https://github.com/ThisIsKareemG/fmusa-kjg/wiki/League-Ground-Requirements
