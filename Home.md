@@ -25,4 +25,5 @@ Welcome to the fmusa-kjg wiki!
 * [[Config Stage-0-GroupSettings]]
 * [[Config Stage-0-LeagueSettings-AllGroups]]
 * [[Config Stage-0-MatchPlanRules]]
+* [[Config Stage-0-TVDecisionDates]]
 
