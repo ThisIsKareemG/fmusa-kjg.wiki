@@ -18,15 +18,19 @@ This will walk through how to set up a Shield Competiton in group league.
 
 ** stage 1 - League Settings
 ![image](https://github.com/user-attachments/assets/4d38c6c0-c84e-43c6-ba75-27397d6749b4)
-![image](https://github.com/user-attachments/assets/d77e4607-e545-4554-b971-ac98a771809a)
-
+--
+![image](https://github.com/user-attachments/assets/d6e22cc0-576b-472b-8d59-03522d569907)
+--
+--
 ** stage 1 - League Settings - Matches from Other Stage
 ![image](https://github.com/user-attachments/assets/aa1b4de6-858d-403d-82d6-146a4bf4e3f4)
-
+--
+--
 * Other Stage Rules
 The Competion would be the completion you created to store the Shield in
 ![image](https://github.com/user-attachments/assets/d63f0b5a-6b41-48a0-82df-08a0d3e83e32)
-
+--
+--
 ** Other Stage Rules - Take Stages Rsultsinto Otehr Stage
 
 ![image](https://github.com/user-attachments/assets/18fd149f-bc13-4037-9d1c-5e0b8b9050e4)
