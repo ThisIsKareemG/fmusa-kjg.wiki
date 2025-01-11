@@ -31,4 +31,7 @@ Welcome to the fmusa-kjg wiki!
   * [[Config Stage-0-GroupDate-MatchDays]]
   * [[Config Stage-0-GroupDate-BreakPeriods]]
   * [[Config Stage-0-GroupDate-TVDates]]
+* Config Stage-0-LeaguseSettings-AllGroups
+  * [[Config Stage-0-LeagueSettings-AllGroups-QualifcationRules]]
+
 
