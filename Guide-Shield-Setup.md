@@ -8,6 +8,8 @@ This will walk through how to set up a Shield Competiton in group league.
 
 ** Stage 1- General
 ![image](https://github.com/user-attachments/assets/8ec54162-a9aa-41a0-9362-9c7c123486ba)
+![image](https://github.com/user-attachments/assets/416cf82d-cfa3-431a-9f3b-60023dd036ac)
+
 
 ** stage 1- Other Comps to add stage to
 ![image](https://github.com/user-attachments/assets/90ad66ab-4e41-48db-b0be-15212db965ba)
