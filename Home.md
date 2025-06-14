@@ -2,8 +2,8 @@ Welcome to the fmusa-kjg wiki!
 
 * Guides and Workthroughs [[GUIDES]]
 
-[[League Design Structure]]
-[[League Structure with Additional Details]]
+* [[League Design Structure]]
+* [[League Structure with Additional Details]]
 
 # USA Configuration
 ## Match Rules
