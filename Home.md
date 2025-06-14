@@ -2,7 +2,7 @@ Welcome to the fmusa-kjg wiki!
 
 * Guides and Workthroughs [[GUIDES]]
 
-[[USA Pyramid Reference]]
+[[League Design Structure]]
 
 # USA Configuration
 ## Match Rules
