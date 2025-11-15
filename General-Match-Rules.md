@@ -70,3 +70,66 @@ Tier | Division Name | Highest Div Level | Lowest Div Level | Use Team Numbers |
 
 </body>
 </html>
+
+<html>
+<body>
+
+<hr>
+<h1>✅ <strong>High Potential Youth Player Age Exemption Table (All Tiers)</strong></h1>
+<p><strong>Scale:</strong></p>
+<ul>
+<li>
+<p><strong>Potential Ability:</strong> 0–200</p>
+</li>
+<li>
+<p><strong>Home Reputation:</strong> 0–200</p>
+</li>
+<li>
+<p><strong>Minimum Age:</strong> actual years (optional per tier)</p>
+</li>
+</ul>
+
+Tier | Division | Exemption Enabled | Minimum Age | Minimum Potential Ability | Minimum Home Reputation
+-- | -- | -- | -- | -- | --
+1 | MLS Premiership | ✔ | 14 | 160 | 150
+2 | ASL Championship | ✔ | 14 | 150 | 140
+3 | ASL League One | ✔ | 15 | 140 | 130
+4 | ASL League Two | ✔ | 15 | 135 | 125
+5 | Frontier League Premier (ex-Gatorade Championship) | ✔ | 15 | 130 | 120
+6 | Frontier League Classic | ✔ | 15 | 125 | 115
+7 | National Amateur Premier League | ✔ | 16 | 120 | 110
+8 | National Amateur Championship | ✔ | 16 | 115 | 100
+9 | Development League Premier | ✔ | 16 | 110 | 90
+10 | Development League Championship | ✔ | 16 | 105 | 80
+
+
+<hr>
+<h1>📌 <strong>Why These Numbers Work</strong></h1>
+<h3><strong>1. Potential Ability thresholds</strong></h3>
+<ul>
+<li>
+<p>160 PA → genuine elite talent (MLS level)</p>
+</li>
+<li>
+<p>140–150 PA → strong prospects (ASL levels)</p>
+</li>
+<li>
+<p>110–120 PA → decent youth players (non-pro/amateur tier)</p>
+</li>
+</ul>
+<p>This ensures <strong>only exceptional kids break through early</strong>, not random 14-year-olds.</p>
+<h3><strong>2. Home Reputation thresholds</strong></h3>
+<p>This prevents players with artificially high PA but <strong>no reputation</strong> from debuting too early.</p>
+<h3><strong>3. Minimum Age</strong></h3>
+<ul>
+<li>
+<p>Top divisions allow <em>rare 14-year-old debuts</em></p>
+</li>
+<li>
+<p>Lower divisions keep it realistic with 15–16 minimum</p>
+</li>
+</ul>
+<hr>
+
+</body>
+</html>
