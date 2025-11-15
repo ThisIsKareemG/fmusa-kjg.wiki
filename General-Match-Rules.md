@@ -71,4 +71,68 @@ Tier | Division Name | Highest Div Level | Lowest Div Level | Use Team Numbers |
 </body>
 </html>
 
+<html>
+<body>
+
+
+Tier | Division Name | High Potential Youth Age Exemption | Minimum Age | Minimum Potential Ability (0–200) | Minimum Home Reputation (0–200) | Notes
+-- | -- | -- | -- | -- | -- | --
+1 | MLS Premiership | ✔️ | 15 | 140 | 120 | Only near-elite prospects can bypass age rules
+2 | ASL Championship | ✔️ | 15 | 130 | 110 | Strong prospects allowed early promotion
+3 | ASL League One | ✔️ | 15 | 120 | 100 | Solid high-potential teenagers
+4 | ASL League Two | ✔️ | 15 | 110 | 90 | Above-average youth prospects
+5 | National Frontier Championship (formerly Gatorade Championship) | ✔️ | 15 | 100 | 80 | Good but not elite prospects
+6 | National Frontier Classic League (formerly Gatorade Classic) | ✔️ | 15 | 95 | 70 | Still competitive but more flexible
+7 | National Amateur Premier League | ✔️ | 15 | 85 | 60 | Allows promising amateurs to break through
+8 | National Amateur Championship | ✔️ | 15 | 75 | 50 | Strong local youth talents
+9 | Development League Premier | ✔️ | 15 | 65 | 40 | Broad access; focuses on youth dev
+10 | Development League Championship | ✔️ | 15 | 60 | 35 | Lowest threshold; intended for youth progression
+
+
+<hr>
+<h1>🎯 <strong>Why these numbers?</strong></h1>
+<h3>🔵 <strong>Minimum Age = 15 across the board</strong></h3>
+<p>FM24 cannot register or play players younger than 15,<br>
+so there is no reason to vary the age per tier.</p>
+<h3>🟣 <strong>Potential thresholds decrease by tier</strong></h3>
+<ul>
+<li>
+<p>Tier 1 demands <strong>near-elite</strong> potential (140+).<br>
+Equivalent to top prospects like Reyna, Davies, Pepi at 16.</p>
+</li>
+<li>
+<p>Lower tiers allow increasingly average prospects.</p>
+</li>
+<li>
+<p>Tier 10 accepts players with PA ~60 (low pro / high amateur).</p>
+</li>
+</ul>
+<h3>🟠 <strong>Home Reputation also decreases</strong></h3>
+<p>Higher-tier clubs require players with stronger regional/national reputation.</p>
+<h3>🟢 <strong>This creates a pyramid where:</strong></h3>
+<ul>
+<li>
+<p><strong>Elite youth get fast-tracked at the top</strong></p>
+</li>
+<li>
+<p><strong>Average youth only get exemptions at lower levels</strong></p>
+</li>
+<li>
+<p><strong>No division becomes flooded with 15–16-year-olds</strong></p>
+</li>
+<li>
+<p><strong>AI behaves realistically in squad building</strong></p>
+</li>
+</ul>
+<hr>
+<h1>📌 <strong>If you want, I can also generate:</strong></h1>
+<p>✅ A matching version for <em>Amateur Contract Player Limits</em><br>
+✅ A version for <em>Foreign Player Youth Exemptions</em><br>
+✅ A version for <em>Academy-only exemption leagues</em><br>
+✅ An export-friendly <strong>Google Sheets version</strong><br>
+✅ Editor-ready <strong>JSON-like format</strong> you can paste into your notes</p>
+<p>Just tell me!</p></body></html><!--EndFragment-->
+</body>
+</html>
+
 
